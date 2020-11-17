@@ -8,7 +8,7 @@ Let me begin by pointing out a few important things:
 
 * **Timing** The general cadence for these 52 lessons appearing, is one per week. However, I have already recorded about 9 lessons, so those are available now, as of this writing on Nov. 16, 2020. I am splitting time between writing "quokka" code, and doing these lessons, but I'm hoping to juggle these while staying at one lesson per week.
 
-* **Work in progress...** As I write this, the code here is complete and has been recorded for the first 9 lessons, and that means that the code up through and including "m01_basics/l_06_comparisons" has been completed. There is other code, that goes beyond, but those are still in progress, and may change, as I continue to write the teaching code, and record the lessons. So, please be patient.
+* **Work in progress...** As I write this, the code here is complete and has been recorded for the first 9 lessons, and that means that the code up through and including "m01_basics/l_06_comparisons" has been completed. There is other code for later lessons that I've written, but those are still in progress, and may change, as I continue to write the teaching code, and record the lessons.
 
 ### Development Environment
 
