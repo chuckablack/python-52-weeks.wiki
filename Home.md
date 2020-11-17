@@ -23,3 +23,18 @@ Every software development effort will involve a development environment. If you
 There are a number of free and for-fee tools, some of which are advanced and fall into the "IDE" (Integrated Development Environment) category. I use PyCharm, Community Edition, which is free, and which seems to be preferred by many Python projects these days.
 
 You can choose whatever you like, and you feel comfortable with. But in the lessons, you will see me using PyCharm.
+
+### Getting Started With PyCharm
+
+If you do choose PyCharm, but are unsure how exactly to install it and get it up and running, here are a few steps:
+
+* Download "PyCharm Community Edition". A quick google search should take you to the page for downloading it.
+* Note that you can run PyCharm on whatever platform you choose - Mac, Windows, Linux. 
+
+You'll see me developing on Linux, because that's where I'm writing quokka and on which I've installed the open source stuff quokka and "52 weeks" have been installed. But if you just want to get started in your most comfortable environment, you can install and write your beginning code on whichever OS you prefer.
+
+* Open PyCharm. When you do this for the first time, you will be asked if you want to open an existing project, or create a new one. If you just want to start writing code, you can create a new one.
+* Once inside PyCharm, you should be able to find your way around, creating a new python file, writing some code, etc.
+* You'll want to run your program - you can do this from within PyCharm - the green right-facing triangle that looks like a "play" button is how you do this.
+
+I'm not going to be able to give you a detailed description and tutorial on PyCharm, but good news - PyCharm has that kind of information. A quick google search for something similar to "writing your first python program pycharm" should get you going quite nicely.
