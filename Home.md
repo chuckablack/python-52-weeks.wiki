@@ -38,3 +38,10 @@ You'll see me developing on Linux, because that's where I'm writing quokka and o
 * You'll want to run your program - you can do this from within PyCharm - the green right-facing triangle that looks like a "play" button is how you do this.
 
 I'm not going to be able to give you a detailed description and tutorial on PyCharm, but good news - PyCharm has that kind of information. A quick google search for something similar to "writing your first python program pycharm" should get you going quite nicely.
+
+Here are some other topics that may be of interest:
+
+* [installing python libraries]()
+* running your code
+* debugging your code
+* diagnosing and fixing problems
