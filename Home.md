@@ -41,6 +41,7 @@ I'm not going to be able to give you a detailed description and tutorial on PyCh
 
 Here are some other topics that may be of interest:
 
+* Python 2 vs Python 3
 * [Installing Python Packages](https://github.com/chuckablack/python-52-weeks/wiki/Installing-Python-Packages)
 * Running your code
 * Debugging your code
