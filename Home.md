@@ -41,7 +41,7 @@ I'm not going to be able to give you a detailed description and tutorial on PyCh
 
 Here are some other topics that may be of interest:
 
-* Installing python libraries
+* [Installing python libraries](https://github.com/chuckablack/python-52-weeks/Installing python libraries)
 * Running your code
 * Debugging your code
 * Diagnosing and fixing problems
