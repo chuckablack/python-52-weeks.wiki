@@ -44,5 +44,5 @@ Here are some other topics that may be of interest:
 * [Python 2 vs Python 3](https://github.com/chuckablack/python-52-weeks/wiki/Python-2-vs-Python-3)
 * [Installing Python Packages](https://github.com/chuckablack/python-52-weeks/wiki/Installing-Python-Packages)
 * [Installation and Environmental Problems](https://github.com/chuckablack/python-52-weeks/wiki/Installation-and-Environmental-Problems)
-* [Running code](https://github.com/chuckablack/python-52-weeks/wiki/Running-Code)
-* Diagnosing and fixing coding problems
+* [Running Code](https://github.com/chuckablack/python-52-weeks/wiki/Running-Code)
+* Debugging Code
