@@ -18,4 +18,4 @@ Sometimes, packages we install require superuser privileges, since they modify s
 
 Depending on your OS, this may be different. With software, *google will be your best friend* - if you google what you are looking for, quite often it will take you to pages that explain how to do exactly what you are looking for.
 
-
+I have observed on one occasion that PyCharm did not pick up a package that I had installed in this way. However, PyCharm has its own mechanism for performing package installations. For example, in week-04, the package 'tabulate' is used. In my case, I needed to add this manually to PyCharm. The good news is that this is very easy - just click on the red squiggly 'error' line underneath the 'import tabulate' statement, and ask PyCharm to install it for you.
