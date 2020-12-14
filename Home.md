@@ -47,4 +47,5 @@ Here are some other topics that may be of interest:
 * [Running Code](https://github.com/chuckablack/python-52-weeks/wiki/Running-Code)
 * Debugging Code
 
+Here is a link to the tentative lesson plan for this course, which I will (hopefully) keep maintained and updated. But be aware that it is subject to change - thanks!)
 * [Tentative Lesson Plan](https://github.com/chuckablack/python-52-weeks/wiki/Lesson-Plan)
