@@ -46,3 +46,5 @@ Here are some other topics that may be of interest:
 * [Installation and Environmental Problems](https://github.com/chuckablack/python-52-weeks/wiki/Installation-and-Environmental-Problems)
 * [Running Code](https://github.com/chuckablack/python-52-weeks/wiki/Running-Code)
 * Debugging Code
+
+* [Tentative Lesson Plan](https://github.com/chuckablack/python-52-weeks/wiki/Lesson-Plan)
